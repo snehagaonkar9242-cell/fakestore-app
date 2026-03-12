@@ -1,0 +1,9 @@
+/* src/App.css */
+
+a {
+  @apply text-blue-600 hover:text-blue-800;
+}
+
+button {
+  @apply rounded-md px-4 py-2 bg-blue-500 text-white hover:bg-blue-600 transition;
+}
